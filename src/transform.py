@@ -1,6 +1,6 @@
 import pandas as pd
 
-
+# Fonction de nettoyage - version 2
 def clean(df: pd.DataFrame) -> pd.DataFrame:
     """
     Nettoie le DataFrame brut :
